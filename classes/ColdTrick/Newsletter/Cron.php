@@ -48,7 +48,7 @@ class Cron {
 			]);
 			
 			foreach ($newsletters as $newsletter) {
-				$logger->notice("Starting: {$newsletter->getDisplayName()} ({$newsletter->guid})");
+				$logger->notice("Newsletter start processing: {$newsletter->getDisplayName()} ({$newsletter->guid})");
 				newsletter_start_commandline_sending($newsletter);
 			}
 		});
