@@ -12,7 +12,7 @@ require_once(__DIR__ . '/lib/functions.php');
 
 return [
 	'plugin' => [
-		'version' => '13.1.2',
+		'version' => '13.1.3',
 		'dependencies' => [
 			'ckeditor' => [],
 		],

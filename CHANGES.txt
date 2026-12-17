@@ -1,6 +1,10 @@
 Version history
 ===============
 
+13.1.3 (2026-12-17):
+
+- several small chores/fixes
+
 13.1.2 (2026-12-03):
 
 - fixed: group owners should be able to see all sent newsletters
